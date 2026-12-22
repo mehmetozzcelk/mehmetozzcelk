@@ -41,5 +41,15 @@ I'm passionate about software development, problem-solving and building practica
 - GitHub: [@mehmetozzcelk](https://github.com/mehmetozzcelk)
 - G-mail : mehmet27012006@gmail.com
 ---
+---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=mehmetozzcelk&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mehmetozzcelk&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mehmetozzcelk&color=8b5cf6&style=flat" />
+</p>
 *Always learning. Always building.*
