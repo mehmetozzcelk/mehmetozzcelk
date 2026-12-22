@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Mehmet! 👋
 
-<!--
-**mehmetozzcelk/mehmetozzcelk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student | Yeditepe University
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student interested in software development, problem-solving, and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying Computer Engineering at Yeditepe University
+- 💻 Learning Java, C and C++
+- 🧠 Interested in Data Structures & Algorithms
+- 🚀 Always learning and exploring new technologies
+
+### 🛠️ Technologies & Tools
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mehmetozzcelk&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mehmetozzcelk&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+*"Consistency is the key to becoming a better developer."*
