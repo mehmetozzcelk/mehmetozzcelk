@@ -23,8 +23,21 @@ I'm passionate about software development, problem-solving and building practica
 `Java` `C` `C++`
 
 **Tools**
+**Development Environments**
 
-`Git` `GitHub` `VS Code`
+`VS Code` `Visual Studio` `Eclipse`
+
+**Hardware & Embedded Systems**
+
+`Vivado` `Arduino IDE`
+
+**Platforms & Scientific Tools**
+
+`Linux` `MATLAB`
+
+**Version Control**
+
+`Git` `GitHub`
 
 ---
 
