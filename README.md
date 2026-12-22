@@ -2,26 +2,38 @@
 
 ### 💻 Computer Engineering Student | Yeditepe University
 
-I'm passionate about software development, problem-solving and learning new technologies.
+I'm passionate about software development, problem-solving and building practical projects.
 
 - 🎓 Computer Engineering Student
 - 💡 Interested in Software Engineering
 - 🌱 Currently learning Java, C and C++
 - 🧠 Exploring Data Structures & Algorithms
-- 🚀 Building projects and improving my skills
+- 🚀 Always improving my programming skills
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Java-orange?logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-blue?logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-blue?logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-red?logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white" />
-</p>
-### 📫 Connect with me
+**Languages**
+
+`Java` `C` `C++`
+
+**Tools**
+
+`Git` `GitHub` `VS Code`
+
+---
+
+## 🎯 Currently Working On
+
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Digital Logic Design
+- Software Development Projects
+
+---
+
+## 📫 Connect With Me
 
 - GitHub: [@mehmetozzcelk](https://github.com/mehmetozzcelk)
 
