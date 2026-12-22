@@ -15,15 +15,12 @@ I'm passionate about software development, problem-solving and learning new tech
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-orange?logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-blue?logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-blue?logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-red?logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white" />
 </p>
-
----
-
 ### 📫 Connect with me
 
 - GitHub: [@mehmetozzcelk](https://github.com/mehmetozzcelk)
