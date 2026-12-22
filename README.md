@@ -36,7 +36,7 @@ I'm passionate about software development, problem-solving and building practica
 ## 📫 Connect With Me
 
 - GitHub: [@mehmetozzcelk](https://github.com/mehmetozzcelk)
-
+- G-mail : mehmet27012006@gmail.com
 ---
 
 *Always learning. Always building.*
