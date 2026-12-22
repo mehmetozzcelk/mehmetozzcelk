@@ -43,8 +43,7 @@ I'm passionate about software development, problem-solving and building practica
 - G-mail : mehmet27012006@gmail.com
 ---
 ---
-
----## 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
   <img src="./profile/stats.svg" width="48%" />
