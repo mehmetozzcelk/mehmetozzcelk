@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" />
+  <img src="./a_wide_dark_minimalist_banner_with_a_charcoal_bla (1).png" width="100%" />
 </p>
 # Hey, I'm Mehmet! 👋
 
