@@ -44,8 +44,10 @@ I'm passionate about software development, problem-solving and building practica
 ---
 ---
 
----
-## 📊 GitHub Statistics
+---## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mehmetozzcelk&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="./profile/stats.svg" width="48%" />
+  <img src="./profile/top-langs.svg" width="48%" />
+</p>
 *Always learning. Always building.*
